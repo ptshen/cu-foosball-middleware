@@ -1,0 +1,7 @@
+.vs/
+*.vsidx
+*.db
+*.ipch
+x64/
+Debug/
+*.dll
